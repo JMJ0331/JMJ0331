@@ -1,36 +1,11 @@
 # 👋 Hi, I'm Jose
 
-I'm a **Frontend Developer** passionate about helping **small businesses and startups** grow by creating clean, visually appealing, and user-focused websites and landing pages.
+I'm a **Frontend Developer** based in Dominican Republic.
 
----
+I design, build and code whaever comes to my head from small projects to some big ones.
 
-## 🚀 What I’m working on
-- Designing and developing responsive websites
-- Converting **Figma designs into code**
-- Building well-structured frontends using modern web standards
-- Improving UI/UX for better user experience and conversions
+My main **Tech Stack** is React, JavaScript, HTML5, CSS3. Personally I use Figma for designing as well as VS Code for coding
 
----
+I've a few public projects going on but some that are not done yet remain private. 
 
-## 🛠️ Tools & Technologies
-- VS Code  
-- Git & GitHub  
-- Figma  
-- HTML5  
-- CSS3  
-- JavaScript  
-
----
-
-## 💡 What I bring
-- Clear and professional communication  
-- Clean, maintainable code  
-- User-focused and modern UI  
-- On-time delivery  
-
----
-
-## 📬 Let’s connect
-If you're looking to build or improve your web presence, feel free to reach out.  
-I’m always open to new projects and collaborations.
-
+If you're looking for a focused programmer who can bring ideas to life meeting timeline; reach out to my email in my profile!
