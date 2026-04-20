@@ -1,6 +1,6 @@
 # 👾 Hi, I'm Jose
 
-I'm a **Intern Full Stack Developer** based in Dominican Republic.
+I'm an **Intern Full Stack Developer** based in Dominican Republic.
 
 I design, build and code whaever comes to my head from small projects to some big ones.
 
