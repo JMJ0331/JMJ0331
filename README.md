@@ -2,10 +2,10 @@
 
 I'm an **Intern Full Stack Developer** based in Dominican Republic.
 
-I design, build and code whaever comes to my head from small projects to some big ones.
+I design, build and code whatever comes to my head from small projects to some big ones.
 
 My main **Tech Stack** is Nodejs, Expressjs, JavaScript, HTML5, CSS3 and more. Personally I use Figma for designing as well as VS Code for coding
 
 I've a few public projects going on but some that are not done yet remain private. 
 
-If you ended up here, it means you may be interested in get my services so I can help you bring things to life! Please refer to my website portfolio to get in touch with me.
+If you ended up here, it means you may be interested in get my services so I can help you bring things to life! Please do not hesitate and get in contact with me.
